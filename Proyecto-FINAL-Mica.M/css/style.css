@@ -1,0 +1,80 @@
+:root {
+    --fuente: pink;
+    --color-texto: red;
+    --color-fondo: rgb(136, 69, 81);
+    --color-secundario: rgb(80, 49, 54);
+
+    --color-claro: rgb(136, 69, 81);
+}
+
+
+body {
+
+    font-family: var(--fuente);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    font-size: 16px;
+    line-height: 1.6;
+
+}
+
+p {
+    display: flex;
+    color: #ffffff;
+    justify-content: center;
+}
+
+
+header {
+    background-color: var(--color-secundario);
+    color: white;
+    padding: 24px 32px;
+    text-align: center;
+}
+
+#inicio img {
+    width: 600px;
+    height: 600px;
+
+
+
+}
+
+nav a {
+    color: var(--color-claro);
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 4px 1px;
+}
+
+.logo {
+    display: flex;
+    align-items: flex-start;
+    align-items: center
+}
+
+
+.logo img {
+    display: flex;
+    height: 110px;
+    width: 130px;
+    justify-content: center;
+}
+
+#inicio {
+    width: 1300px;
+    height: 650px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+blockquote{
+     
+     border-left: 4px solid rgb(199, 123, 182);
+    padding-left: 10px;
+    background-color: #d889b7;
+    font-style:italic
+  
+  }
+
